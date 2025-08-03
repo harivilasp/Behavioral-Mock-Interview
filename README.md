@@ -103,6 +103,10 @@ Includes 20 common behavioral interview questions covering:
 - **Frontend**: React 18 with Vite
 - **Styling**: CSS3 with modern design patterns
 - **AI**: Google Gemini 1.5 Flash API
+- **Type Safety**: BAML
+- **Speech Recognition**: Web Speech API
+- **Build Tool**: Vite
+- **AI**: Google Gemini 1.5 Flash API with BAML for type-safe outputs
 - **Speech Recognition**: Web Speech API
 - **Build Tool**: Vite
 
